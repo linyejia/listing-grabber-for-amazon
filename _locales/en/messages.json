@@ -1,0 +1,542 @@
+{
+  "appName": {
+    "message": "Listing Grabber for Amazon"
+  },
+  "appDesc": {
+    "message": "Every Amazon listing asset at original resolution — images, A+, Brand Story, variants, video, text. All local, no sign-in."
+  },
+  "offscreenReason": {
+    "message": "Join video segments, remux them and produce a saveable file"
+  },
+  "btnExportAll": {
+    "message": "Export all"
+  },
+  "btnExportSel": {
+    "message": "Export selected"
+  },
+  "btnClear": {
+    "message": "Clear"
+  },
+  "btnDiag": {
+    "message": "Diagnostics"
+  },
+  "btnBack": {
+    "message": "Back"
+  },
+  "btnCopyDiag": {
+    "message": "Copy report"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "tipExportAll": {
+    "message": "Export every video in this page's library as CSV"
+  },
+  "tipExportSel": {
+    "message": "Export only the ticked rows"
+  },
+  "tipExportSelN": {
+    "message": "Export the $1 ticked rows"
+  },
+  "tipExportSelNone": {
+    "message": "Tick a few rows first"
+  },
+  "tipClear": {
+    "message": "Clear the video library for this page"
+  },
+  "curPage": {
+    "message": "Current page"
+  },
+  "tally": {
+    "message": "Library <b>$1</b>"
+  },
+  "tallyFailed": {
+    "message": "$1 failed"
+  },
+  "tallyFresh": {
+    "message": "$1 new"
+  },
+  "siteTag": {
+    "message": "$1"
+  },
+  "kindDp": {
+    "message": "Product $1"
+  },
+  "kindShop": {
+    "message": "Creator page $1"
+  },
+  "kindLive": {
+    "message": "Amazon Live"
+  },
+  "kindStore": {
+    "message": "Brand store $1"
+  },
+  "kindSearch": {
+    "message": "Search “$1”"
+  },
+  "kindBest": {
+    "message": "Best Sellers $1"
+  },
+  "site_com": {
+    "message": "United States"
+  },
+  "site_ca": {
+    "message": "Canada"
+  },
+  "site_com_mx": {
+    "message": "Mexico"
+  },
+  "site_com_br": {
+    "message": "Brazil"
+  },
+  "site_co_uk": {
+    "message": "United Kingdom"
+  },
+  "site_de": {
+    "message": "Germany"
+  },
+  "site_fr": {
+    "message": "France"
+  },
+  "site_it": {
+    "message": "Italy"
+  },
+  "site_es": {
+    "message": "Spain"
+  },
+  "site_nl": {
+    "message": "Netherlands"
+  },
+  "site_se": {
+    "message": "Sweden"
+  },
+  "site_pl": {
+    "message": "Poland"
+  },
+  "site_com_be": {
+    "message": "Belgium"
+  },
+  "site_ie": {
+    "message": "Ireland"
+  },
+  "site_co_jp": {
+    "message": "Japan"
+  },
+  "site_in": {
+    "message": "India"
+  },
+  "site_sg": {
+    "message": "Singapore"
+  },
+  "site_com_au": {
+    "message": "Australia"
+  },
+  "site_ae": {
+    "message": "United Arab Emirates"
+  },
+  "site_sa": {
+    "message": "Saudi Arabia"
+  },
+  "site_eg": {
+    "message": "Egypt"
+  },
+  "site_com_tr": {
+    "message": "Türkiye"
+  },
+  "searchPh": {
+    "message": "Search creator or title…"
+  },
+  "selAll": {
+    "message": "Select all"
+  },
+  "unknownVideo": {
+    "message": "Video $1"
+  },
+  "badgeHd": {
+    "message": "HD"
+  },
+  "badgeSd": {
+    "message": "SD"
+  },
+  "tipHls": {
+    "message": "Adaptive stream — quality is selectable, up to 1080p"
+  },
+  "tipMp4": {
+    "message": "Single file — fixed quality"
+  },
+  "tagNet": {
+    "message": "Playback"
+  },
+  "tipNet": {
+    "message": "Not written into the page — captured from the network while something played, so it has no title or cover"
+  },
+  "tagBrand": {
+    "message": "Brand"
+  },
+  "tipFailed": {
+    "message": "Last attempt failed: $1"
+  },
+  "tipCopyMp4": {
+    "message": "Copy MP4 link"
+  },
+  "tipCopyM3u8": {
+    "message": "Copy m3u8 link"
+  },
+  "copiedShort": {
+    "message": "Copied"
+  },
+  "copyFail": {
+    "message": "Copy failed"
+  },
+  "tipExpand": {
+    "message": "Open in a tab — the popup is capped at 600px tall, a tab is not"
+  },
+  "modeCompact": {
+    "message": "Compact list"
+  },
+  "modeGrid": {
+    "message": "Large thumbnails"
+  },
+  "lblQuality": {
+    "message": "Quality"
+  },
+  "qBest": {
+    "message": "Best available"
+  },
+  "qSingle": {
+    "message": "Single quality"
+  },
+  "qLoading": {
+    "message": "Loading…"
+  },
+  "qHighest": {
+    "message": " (best)"
+  },
+  "lblFilename": {
+    "message": "File name"
+  },
+  "chkSubs": {
+    "message": "Also download subtitles (.vtt)"
+  },
+  "btnDownload": {
+    "message": "Download"
+  },
+  "btnDownloadN": {
+    "message": "Download $1"
+  },
+  "btnDownloading": {
+    "message": "Downloading…"
+  },
+  "btnRetryN": {
+    "message": "Retry the $1 that failed"
+  },
+  "hintRefresh": {
+    "message": "Refresh the page to pick up more — Amazon only renders some of them per load"
+  },
+  "emptyH": {
+    "message": "No video on this page"
+  },
+  "emptyP": {
+    "message": "Amazon only renders some of its videos per load — a refresh often turns up new ones."
+  },
+  "emptyHint": {
+    "message": "Still nothing? Hit <code>Diagnostics</code> at the bottom right, copy the report and send it to the developer"
+  },
+  "pPreparing": {
+    "message": "Preparing…"
+  },
+  "pQueued": {
+    "message": "Queued — $1 items…"
+  },
+  "pReadPlaylist": {
+    "message": "Reading playlist…"
+  },
+  "pSegs": {
+    "message": "$1 segments — starting…"
+  },
+  "pDlSeg": {
+    "message": "Downloading $1/$2 · $3 MB"
+  },
+  "pDlMp4": {
+    "message": "Downloading MP4…"
+  },
+  "pDlBytes": {
+    "message": "Downloading $1 MB"
+  },
+  "pDlBytesTotal": {
+    "message": "Downloading $1 MB / $2 MB"
+  },
+  "pJoin": {
+    "message": "Joining…"
+  },
+  "pRemux": {
+    "message": "Remuxing to MP4…"
+  },
+  "pSize": {
+    "message": "$1 MB · $2 s"
+  },
+  "pSizeTs": {
+    "message": "Remux failed, saved as TS · $1 MB · $2 s"
+  },
+  "pSaved": {
+    "message": "Saved"
+  },
+  "errFailedWith": {
+    "message": "Failed: $1"
+  },
+  "unknownTitle": {
+    "message": "Unknown video"
+  },
+  "errFailed": {
+    "message": "Failed"
+  },
+  "errSaveFailed": {
+    "message": "Could not save"
+  },
+  "errNoEngine": {
+    "message": "The download engine did not respond — please try again"
+  },
+  "errUnknown": {
+    "message": "Unknown error"
+  },
+  "errInterrupted": {
+    "message": "Download was interrupted"
+  },
+  "errSegFail": {
+    "message": "Segment download failed after $1 retries: $2"
+  },
+  "errNoMux": {
+    "message": "mux.js did not load"
+  },
+  "errRemuxOut": {
+    "message": "Remux produced a bad file ($1 bytes)"
+  },
+  "errNoVariant": {
+    "message": "No usable quality in the master playlist"
+  },
+  "errNoSegs": {
+    "message": "No segments in the playlist"
+  },
+  "batchAllDone": {
+    "message": "All $1 saved"
+  },
+  "batchPartial": {
+    "message": "$2 of $1 saved, $3 failed"
+  },
+  "batchFailedList": {
+    "message": "Failed: $1"
+  },
+  "batchFailedMore": {
+    "message": " and $1 more"
+  },
+  "batchJoin": {
+    "message": ", "
+  },
+  "unnamed": {
+    "message": "untitled"
+  },
+  "lblLang": {
+    "message": "Language"
+  },
+  "langAuto": {
+    "message": "System"
+  },
+  "csvSource": {
+    "message": "Source"
+  },
+  "csvTitle": {
+    "message": "Title"
+  },
+  "csvDur": {
+    "message": "Duration"
+  },
+  "csvQual": {
+    "message": "Quality"
+  },
+  "csvAddedAt": {
+    "message": "Added at"
+  },
+  "csvError": {
+    "message": "Error"
+  },
+  "csvAsin": {
+    "message": "ASIN"
+  },
+  "csvSite": {
+    "message": "Marketplace"
+  },
+  "csvUrl": {
+    "message": "Video URL"
+  },
+  "csvThumb": {
+    "message": "Thumbnail URL"
+  },
+  "csvBase": {
+    "message": "Amazon videos"
+  },
+  "csvTagSel": {
+    "message": "selected"
+  },
+  "emptyStaleH": {
+    "message": "This tab hasn’t been refreshed since the extension loaded"
+  },
+  "emptyStaleP": {
+    "message": "The extension has to start listening from the page’s first millisecond, so it can’t see anything on a tab that was already open."
+  },
+  "emptyOtherH": {
+    "message": "This isn’t an Amazon page"
+  },
+  "emptyOtherP": {
+    "message": "Open any Amazon page — a product page, a creator storefront, Amazon Live, Best Sellers, a brand store or search results — then click here."
+  },
+  "tipShot": {
+    "message": "No cover on Amazon's side — click to grab a frame from the video"
+  },
+  "btnShotAll": {
+    "message": "Make $1 covers"
+  },
+  "btnShotProg": {
+    "message": "Making covers $1/$2"
+  },
+  "btnReload": {
+    "message": "Refresh this page"
+  },
+  "viewVideo": {
+    "message": "Videos"
+  },
+  "viewImages": {
+    "message": "Images"
+  },
+  "viewInfo": {
+    "message": "Listing"
+  },
+  "grpMain": {
+    "message": "Main + alt images"
+  },
+  "grpAplus": {
+    "message": "A+ content"
+  },
+  "grpStory": {
+    "message": "Brand Story"
+  },
+  "imgNoRaw": {
+    "message": "page size only"
+  },
+  "imgTally": {
+    "message": "$1 images"
+  },
+  "btnDlImgN": {
+    "message": "Download $1 images"
+  },
+  "btnDlImgPick": {
+    "message": "Select the images you want"
+  },
+  "btnDlImgWorking": {
+    "message": "Downloading…"
+  },
+  "hintImg": {
+    "message": "Originals are pulled where they exist — often larger than what the page shows"
+  },
+  "imgProg": {
+    "message": "Saving $1 / $2"
+  },
+  "imgDone": {
+    "message": "Saved"
+  },
+  "imgDonePartial": {
+    "message": "Done, $1 failed"
+  },
+  "infoTitle": {
+    "message": "Title"
+  },
+  "infoFacts": {
+    "message": "At a glance"
+  },
+  "infoBullets": {
+    "message": "Bullet points"
+  },
+  "infoAplus": {
+    "message": "A+ text"
+  },
+  "infoBrand": {
+    "message": "Brand"
+  },
+  "infoPrice": {
+    "message": "Price"
+  },
+  "infoRating": {
+    "message": "Rating"
+  },
+  "infoReviews": {
+    "message": "Reviews"
+  },
+  "btnCopy": {
+    "message": "Copy"
+  },
+  "btnSaveMd": {
+    "message": "Save as listing.md"
+  },
+  "btnExportListing": {
+    "message": "Export listing CSV"
+  },
+  "hintInfo": {
+    "message": "Saved next to this listing's images"
+  },
+  "grpVariant": {
+    "message": "Other variants"
+  },
+  "grpColorUnit": {
+    "message": " colors"
+  },
+  "btnVarFetch": {
+    "message": "Fetch all $1 galleries"
+  },
+  "btnStop": {
+    "message": "Stop"
+  },
+  "varProg": {
+    "message": "Fetching variant $1 / $2"
+  },
+  "varConfirm": {
+    "message": "Fetch full galleries for $1 variants?\n\nThis loads one product page per variant — roughly $2 MB and about $3 min.\nRuns without your Amazon sign-in, one at a time, and can be stopped anytime."
+  },
+  "varFailed": {
+    "message": "$1 variants failed — retry"
+  },
+  "varFailedTip": {
+    "message": "Open 诊断 for the reason codes"
+  },
+  "varPaused": {
+    "message": "Paused — reopen the product page to continue"
+  },
+  "varPausedTip": {
+    "message": "Variant galleries are fetched through the product page itself. That tab was closed or navigated away."
+  },
+  "varBlocked": {
+    "message": "Amazon blocked the requests — main images kept"
+  },
+  "varBlockedTip": {
+    "message": "Stopped after 5 blocked requests in a row. Every variant's main image is already in the library."
+  },
+  "varNoTab": {
+    "message": "Open the product page first"
+  },
+  "dimTipRaw": {
+    "message": "Original upload $1×$2 — the page only displays $3×$4"
+  },
+  "btnDlImgZip": {
+    "message": "Download as one ZIP"
+  },
+  "zipProg": {
+    "message": "Packing $1 / $2"
+  },
+  "zipDone": {
+    "message": "Packed $1 images"
+  },
+  "zipDonePartial": {
+    "message": "Packed $1 — $2 could not be fetched"
+  },
+  "zipFailed": {
+    "message": "Could not build the ZIP — try without it"
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "appName": {
+    "message": "Listing Grabber for Amazon"
+  },
+  "appDesc": {
+    "message": "一次导出亚马逊 listing 全部素材：主图、A+、品牌故事、变体、视频、文本 —— 按原图分辨率下载，全程本地。"
+  },
+  "offscreenReason": {
+    "message": "拼接视频分片、转封装并生成可保存的文件"
+  },
+  "btnExportAll": {
+    "message": "导出全部"
+  },
+  "btnExportSel": {
+    "message": "导出勾选"
+  },
+  "btnClear": {
+    "message": "清空"
+  },
+  "btnDiag": {
+    "message": "诊断"
+  },
+  "btnBack": {
+    "message": "返回"
+  },
+  "btnCopyDiag": {
+    "message": "复制诊断报告"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "tipExportAll": {
+    "message": "把本页库里的全部视频导出为 CSV"
+  },
+  "tipExportSel": {
+    "message": "只导出列表里勾选的"
+  },
+  "tipExportSelN": {
+    "message": "导出勾选的 $1 条"
+  },
+  "tipExportSelNone": {
+    "message": "先在列表里勾选几条"
+  },
+  "tipClear": {
+    "message": "清空本页范围的视频库"
+  },
+  "curPage": {
+    "message": "当前页面"
+  },
+  "tally": {
+    "message": "库中 <b>$1</b>"
+  },
+  "tallyFailed": {
+    "message": "失败 $1"
+  },
+  "tallyFresh": {
+    "message": "本次新增 $1"
+  },
+  "siteTag": {
+    "message": "$1站"
+  },
+  "kindDp": {
+    "message": "商品 $1"
+  },
+  "kindShop": {
+    "message": "创作者主页 $1"
+  },
+  "kindLive": {
+    "message": "Amazon Live"
+  },
+  "kindStore": {
+    "message": "品牌旗舰店 $1"
+  },
+  "kindSearch": {
+    "message": "搜索「$1」"
+  },
+  "kindBest": {
+    "message": "畅销榜 $1"
+  },
+  "site_com": {
+    "message": "美国"
+  },
+  "site_ca": {
+    "message": "加拿大"
+  },
+  "site_com_mx": {
+    "message": "墨西哥"
+  },
+  "site_com_br": {
+    "message": "巴西"
+  },
+  "site_co_uk": {
+    "message": "英国"
+  },
+  "site_de": {
+    "message": "德国"
+  },
+  "site_fr": {
+    "message": "法国"
+  },
+  "site_it": {
+    "message": "意大利"
+  },
+  "site_es": {
+    "message": "西班牙"
+  },
+  "site_nl": {
+    "message": "荷兰"
+  },
+  "site_se": {
+    "message": "瑞典"
+  },
+  "site_pl": {
+    "message": "波兰"
+  },
+  "site_com_be": {
+    "message": "比利时"
+  },
+  "site_ie": {
+    "message": "爱尔兰"
+  },
+  "site_co_jp": {
+    "message": "日本"
+  },
+  "site_in": {
+    "message": "印度"
+  },
+  "site_sg": {
+    "message": "新加坡"
+  },
+  "site_com_au": {
+    "message": "澳大利亚"
+  },
+  "site_ae": {
+    "message": "阿联酋"
+  },
+  "site_sa": {
+    "message": "沙特"
+  },
+  "site_eg": {
+    "message": "埃及"
+  },
+  "site_com_tr": {
+    "message": "土耳其"
+  },
+  "searchPh": {
+    "message": "搜创作者或标题…"
+  },
+  "selAll": {
+    "message": "全选"
+  },
+  "unknownVideo": {
+    "message": "视频 $1"
+  },
+  "badgeHd": {
+    "message": "高清"
+  },
+  "badgeSd": {
+    "message": "标清"
+  },
+  "tipHls": {
+    "message": "分片流，画质可选，最高 1080p"
+  },
+  "tipMp4": {
+    "message": "单一文件，画质固定"
+  },
+  "tagNet": {
+    "message": "播放抓取"
+  },
+  "tipNet": {
+    "message": "页面里没有写这条，是播放时从网络抓到的，所以没有标题和封面"
+  },
+  "tagBrand": {
+    "message": "品牌"
+  },
+  "tipFailed": {
+    "message": "上次失败：$1"
+  },
+  "tipCopyMp4": {
+    "message": "复制 MP4 地址"
+  },
+  "tipCopyM3u8": {
+    "message": "复制 m3u8 地址"
+  },
+  "copiedShort": {
+    "message": "已复制"
+  },
+  "copyFail": {
+    "message": "复制失败"
+  },
+  "tipExpand": {
+    "message": "在标签页里打开 —— 弹窗高度被浏览器卡在 600px，标签页没有这个限制"
+  },
+  "modeCompact": {
+    "message": "紧凑列表"
+  },
+  "modeGrid": {
+    "message": "大图网格"
+  },
+  "lblQuality": {
+    "message": "画质"
+  },
+  "qBest": {
+    "message": "最高画质"
+  },
+  "qSingle": {
+    "message": "单一画质"
+  },
+  "qLoading": {
+    "message": "读取中…"
+  },
+  "qHighest": {
+    "message": "（最高）"
+  },
+  "lblFilename": {
+    "message": "文件名"
+  },
+  "chkSubs": {
+    "message": "同时下载字幕 (.vtt)"
+  },
+  "btnDownload": {
+    "message": "下载"
+  },
+  "btnDownloadN": {
+    "message": "下载选中 $1 个"
+  },
+  "btnDownloading": {
+    "message": "下载中…"
+  },
+  "btnRetryN": {
+    "message": "重试失败的 $1 个"
+  },
+  "hintRefresh": {
+    "message": "刷新页面可以收到更多视频 —— 亚马逊每次只渲染一部分"
+  },
+  "emptyH": {
+    "message": "这个页面没有视频"
+  },
+  "emptyP": {
+    "message": "亚马逊每次加载只渲染一部分视频，刷新一下常常会出现新的。"
+  },
+  "emptyHint": {
+    "message": "仍然没有？点右下角 <code>诊断</code> 复制报告，发给开发者"
+  },
+  "pPreparing": {
+    "message": "准备中…"
+  },
+  "pQueued": {
+    "message": "排队中，共 $1 个…"
+  },
+  "pReadPlaylist": {
+    "message": "读取播放列表…"
+  },
+  "pSegs": {
+    "message": "共 $1 个分片，开始下载…"
+  },
+  "pDlSeg": {
+    "message": "下载中 $1/$2 · $3 MB"
+  },
+  "pDlMp4": {
+    "message": "下载 MP4…"
+  },
+  "pDlBytes": {
+    "message": "下载中 $1 MB"
+  },
+  "pDlBytesTotal": {
+    "message": "下载中 $1 MB / $2 MB"
+  },
+  "pJoin": {
+    "message": "拼接…"
+  },
+  "pRemux": {
+    "message": "转封装为 MP4…"
+  },
+  "pSize": {
+    "message": "$1 MB · $2 秒"
+  },
+  "pSizeTs": {
+    "message": "转封装失败，已保存为 TS · $1 MB · $2 秒"
+  },
+  "pSaved": {
+    "message": "已保存"
+  },
+  "errFailedWith": {
+    "message": "失败：$1"
+  },
+  "unknownTitle": {
+    "message": "未知视频"
+  },
+  "errFailed": {
+    "message": "失败"
+  },
+  "errSaveFailed": {
+    "message": "保存失败"
+  },
+  "errNoEngine": {
+    "message": "下载引擎没有响应，请重试"
+  },
+  "errUnknown": {
+    "message": "未知错误"
+  },
+  "errInterrupted": {
+    "message": "下载被中断"
+  },
+  "errSegFail": {
+    "message": "分片下载失败（重试 $1 次）：$2"
+  },
+  "errNoMux": {
+    "message": "mux.js 未加载"
+  },
+  "errRemuxOut": {
+    "message": "转封装输出异常（$1 字节）"
+  },
+  "errNoVariant": {
+    "message": "主播放列表里没有可用的画质"
+  },
+  "errNoSegs": {
+    "message": "播放列表里没有分片"
+  },
+  "batchAllDone": {
+    "message": "全部 $1 个已保存"
+  },
+  "batchPartial": {
+    "message": "$1 个里成功 $2 个，失败 $3 个"
+  },
+  "batchFailedList": {
+    "message": "失败的：$1"
+  },
+  "batchFailedMore": {
+    "message": " 等 $1 个"
+  },
+  "batchJoin": {
+    "message": "、"
+  },
+  "unnamed": {
+    "message": "未命名"
+  },
+  "lblLang": {
+    "message": "语言"
+  },
+  "langAuto": {
+    "message": "跟随浏览器"
+  },
+  "csvSource": {
+    "message": "来源"
+  },
+  "csvTitle": {
+    "message": "标题"
+  },
+  "csvDur": {
+    "message": "时长"
+  },
+  "csvQual": {
+    "message": "画质"
+  },
+  "csvAddedAt": {
+    "message": "入库时间"
+  },
+  "csvError": {
+    "message": "失败原因"
+  },
+  "csvAsin": {
+    "message": "ASIN"
+  },
+  "csvSite": {
+    "message": "站点"
+  },
+  "csvUrl": {
+    "message": "视频地址"
+  },
+  "csvThumb": {
+    "message": "封面地址"
+  },
+  "csvBase": {
+    "message": "视频清单"
+  },
+  "csvTagSel": {
+    "message": "勾选"
+  },
+  "emptyStaleH": {
+    "message": "这个标签页在扩展加载之后还没刷新过"
+  },
+  "emptyStaleP": {
+    "message": "扩展要从页面加载的第一毫秒开始监听，所以它在一个早就打开着的标签页上什么都看不到。"
+  },
+  "emptyOtherH": {
+    "message": "这不是亚马逊页面"
+  },
+  "emptyOtherP": {
+    "message": "打开任意亚马逊页面 —— 商品详情页、创作者主页、Amazon Live、畅销榜、品牌旗舰店、搜索结果都行 —— 再点这里。"
+  },
+  "tipShot": {
+    "message": "亚马逊那边没有封面 —— 点一下从视频里抓一帧"
+  },
+  "btnShotAll": {
+    "message": "生成 $1 张封面"
+  },
+  "btnShotProg": {
+    "message": "生成封面 $1/$2"
+  },
+  "btnReload": {
+    "message": "刷新这个页面"
+  },
+  "viewVideo": {
+    "message": "视频"
+  },
+  "viewImages": {
+    "message": "图片"
+  },
+  "viewInfo": {
+    "message": "信息"
+  },
+  "grpMain": {
+    "message": "主图 + 副图"
+  },
+  "grpAplus": {
+    "message": "A+ 内容"
+  },
+  "grpStory": {
+    "message": "品牌故事"
+  },
+  "imgNoRaw": {
+    "message": "只有页面尺寸"
+  },
+  "imgTally": {
+    "message": "$1 张图"
+  },
+  "btnDlImgN": {
+    "message": "下载 $1 张图"
+  },
+  "btnDlImgPick": {
+    "message": "先勾选要下的图"
+  },
+  "btnDlImgWorking": {
+    "message": "下载中…"
+  },
+  "hintImg": {
+    "message": "有原图的抓原图 —— 通常比页面上显示的大"
+  },
+  "imgProg": {
+    "message": "正在保存 $1 / $2"
+  },
+  "imgDone": {
+    "message": "已保存"
+  },
+  "imgDonePartial": {
+    "message": "完成，$1 张失败"
+  },
+  "infoTitle": {
+    "message": "标题"
+  },
+  "infoFacts": {
+    "message": "概览"
+  },
+  "infoBullets": {
+    "message": "五点描述"
+  },
+  "infoAplus": {
+    "message": "A+ 文案"
+  },
+  "infoBrand": {
+    "message": "品牌"
+  },
+  "infoPrice": {
+    "message": "价格"
+  },
+  "infoRating": {
+    "message": "星级"
+  },
+  "infoReviews": {
+    "message": "评论数"
+  },
+  "btnCopy": {
+    "message": "复制"
+  },
+  "btnSaveMd": {
+    "message": "存成 listing.md"
+  },
+  "btnExportListing": {
+    "message": "导出 listing CSV"
+  },
+  "hintInfo": {
+    "message": "和这条 listing 的图片存在同一个文件夹"
+  },
+  "grpVariant": {
+    "message": "其它变体"
+  },
+  "grpColorUnit": {
+    "message": " 个颜色"
+  },
+  "btnVarFetch": {
+    "message": "取全部 $1 个变体的副图"
+  },
+  "btnStop": {
+    "message": "停止"
+  },
+  "varProg": {
+    "message": "正在取第 $1 / $2 个变体"
+  },
+  "varConfirm": {
+    "message": "要取这 $1 个变体的完整副图吗？\n\n每个变体要取一次它的商品页，合计约 $2 MB、约 $3 分钟。\n不带你的亚马逊登录态，逐个跑，随时可以停。"
+  },
+  "varFailed": {
+    "message": "$1 个变体没取到，重试"
+  },
+  "varFailedTip": {
+    "message": "原因代号在「诊断」里"
+  },
+  "varPaused": {
+    "message": "已暂停 —— 回到商品页可继续"
+  },
+  "varPausedTip": {
+    "message": "变体副图要经由商品页本身去取。那个标签页被关了，或者已经离开亚马逊。"
+  },
+  "varBlocked": {
+    "message": "被亚马逊挡下，已保留变体主图"
+  },
+  "varBlockedTip": {
+    "message": "连续 5 次被挡就停了。每个变体的主图已经在库里。"
+  },
+  "varNoTab": {
+    "message": "请先打开商品页"
+  },
+  "dimTipRaw": {
+    "message": "原图 $1×$2 —— 页面上只显示 $3×$4"
+  },
+  "btnDlImgZip": {
+    "message": "打包成 1 个 ZIP"
+  },
+  "zipProg": {
+    "message": "正在打包 $1 / $2"
+  },
+  "zipDone": {
+    "message": "已打包 $1 张图"
+  },
+  "zipDonePartial": {
+    "message": "已打包 $1 张，$2 张没取到"
+  },
+  "zipFailed": {
+    "message": "打包失败 —— 换成逐个文件试试"
+  }
+}
